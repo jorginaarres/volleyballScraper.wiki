@@ -1,1 +1,1 @@
-Welcome to the volleyballScraper wiki!
+[Tota la informació a Readme.md](https://github.com/jorginaarres/volleyballScraper)
